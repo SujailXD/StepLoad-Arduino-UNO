@@ -319,7 +319,7 @@ void setup() {
       cmdSetNrep = cli.addCmd("setnrep");  //Set commadn settigns 
       cmdSetNrep.addPosArg("nrepvalue", 3);
       const static char StrNrep[] PROGMEM = "Set the nubmer of pulses to be geenerated on a signle run"; 
-      cmdSetOfftime.setDescription(StrNrep);
+      cmdSetNrep.setDescription(StrNrep);
 
       cmdHelp = cli.addCmd("help"); //Help command settigns 
       const static char StrHelp[] PROGMEM = "Display help massage, command list and arguments ";
